@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  font-family: "TT Hoves Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #f9f9f9;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+  background: #eee;
+  margin: 0;
+}
+nav ul li {
+  padding: 1rem;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+}
+nav ul li a.active {
+  font-weight: bold;
+}

@@ -1,0 +1,966 @@
+[
+  {
+    "id": "FL001",
+    "flightNumber": "BA1234",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "07:30",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "08:45",
+      "terminal": "3"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 89,
+      "premiumEconomy": 189,
+      "business": 389
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL002",
+    "flightNumber": "U2456",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "08:15",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "09:25",
+      "terminal": "1"
+    },
+    "duration": "1h 10m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 45,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL003",
+    "flightNumber": "FR789",
+    "airline": "FR",
+    "airlineName": "Ryanair",
+    "departure": {
+      "airport": "STN",
+      "city": "London",
+      "time": "09:45",
+      "terminal": "1"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "11:00",
+      "terminal": "3"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "B737",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 39,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL004",
+    "flightNumber": "BA5678",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "10:30",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "EDI",
+      "city": "Edinburgh",
+      "time": "12:15",
+      "terminal": "1"
+    },
+    "duration": "1h 45m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 125,
+      "premiumEconomy": 245,
+      "business": 485
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL005",
+    "flightNumber": "U2901",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "11:20",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "EDI",
+      "city": "Edinburgh",
+      "time": "13:05",
+      "terminal": "1"
+    },
+    "duration": "1h 45m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 65,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL006",
+    "flightNumber": "BA9012",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "13:45",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "GLA",
+      "city": "Glasgow",
+      "time": "15:30",
+      "terminal": "1"
+    },
+    "duration": "1h 45m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 135,
+      "premiumEconomy": 255,
+      "business": 495
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL007",
+    "flightNumber": "BA1235",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "08:37",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "09:52",
+      "terminal": "3"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 95,
+      "premiumEconomy": 195,
+      "business": 395
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL008",
+    "flightNumber": "BA1236",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "13:55",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "15:10",
+      "terminal": "3"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 105,
+      "premiumEconomy": 205,
+      "business": 405
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL009",
+    "flightNumber": "U2457",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "07:56",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "09:06",
+      "terminal": "1"
+    },
+    "duration": "1h 10m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 55,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL010",
+    "flightNumber": "U2458",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "17:01",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "18:11",
+      "terminal": "1"
+    },
+    "duration": "1h 10m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 65,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL011",
+    "flightNumber": "U2345",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "14:30",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "GLA",
+      "city": "Glasgow",
+      "time": "16:15",
+      "terminal": "1"
+    },
+    "duration": "1h 45m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 55,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL012",
+    "flightNumber": "BA3456",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "16:00",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "BHX",
+      "city": "Birmingham",
+      "time": "17:15",
+      "terminal": "1"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 95,
+      "premiumEconomy": 195,
+      "business": 395
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL013",
+    "flightNumber": "U2678",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "17:45",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "BHX",
+      "city": "Birmingham",
+      "time": "19:00",
+      "terminal": "1"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 50,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL014",
+    "flightNumber": "BA4567",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "18:30",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "EDI",
+      "city": "Edinburgh",
+      "time": "20:15",
+      "terminal": "1"
+    },
+    "duration": "1h 45m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 115,
+      "premiumEconomy": 225,
+      "business": 445
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL015",
+    "flightNumber": "U2902",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "19:15",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "EDI",
+      "city": "Edinburgh",
+      "time": "21:00",
+      "terminal": "1"
+    },
+    "duration": "1h 45m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 75,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL016",
+    "flightNumber": "BA5679",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "20:00",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "GLA",
+      "city": "Glasgow",
+      "time": "21:45",
+      "terminal": "1"
+    },
+    "duration": "1h 45m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 125,
+      "premiumEconomy": 245,
+      "business": 485
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL017",
+    "flightNumber": "U2903",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "21:30",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "GLA",
+      "city": "Glasgow",
+      "time": "23:15",
+      "terminal": "1"
+    },
+    "duration": "1h 45m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 85,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL018",
+    "flightNumber": "BA6789",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "06:00",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "07:15",
+      "terminal": "3"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 145,
+      "premiumEconomy": 285,
+      "business": 565
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL019",
+    "flightNumber": "BA7890",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "22:00",
+      "terminal": "5"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "23:15",
+      "terminal": "3"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 165,
+      "premiumEconomy": 305,
+      "business": 585
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL020",
+    "flightNumber": "U2904",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "05:30",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "06:40",
+      "terminal": "1"
+    },
+    "duration": "1h 10m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 75,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL021",
+    "flightNumber": "U2905",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "23:45",
+      "terminal": "N"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "00:55",
+      "terminal": "1"
+    },
+    "duration": "1h 10m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 85,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL022",
+    "flightNumber": "MAN-LHR-001",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "08:00",
+      "terminal": "3"
+    },
+    "arrival": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "09:15",
+      "terminal": "5"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 95,
+      "premiumEconomy": 195,
+      "business": 395
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL023",
+    "flightNumber": "MAN-LGW-001",
+    "airline": "U2",
+    "airlineName": "easyJet",
+    "departure": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "09:30",
+      "terminal": "1"
+    },
+    "arrival": {
+      "airport": "LGW",
+      "city": "London",
+      "time": "10:45",
+      "terminal": "N"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 65,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL024",
+    "flightNumber": "MAN-STN-001",
+    "airline": "FR",
+    "airlineName": "Ryanair",
+    "departure": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "13:15",
+      "terminal": "3"
+    },
+    "arrival": {
+      "airport": "STN",
+      "city": "London",
+      "time": "14:30",
+      "terminal": "1"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "B737",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 55,
+      "premiumEconomy": null,
+      "business": null
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 0
+    },
+    "amenities": ["WiFi"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL025",
+    "flightNumber": "MAN-LCY-001",
+    "airline": "BA",
+    "airlineName": "British Airways",
+    "departure": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "15:45",
+      "terminal": "3"
+    },
+    "arrival": {
+      "airport": "LCY",
+      "city": "London",
+      "time": "17:00",
+      "terminal": "1"
+    },
+    "duration": "1h 15m",
+    "stops": 0,
+    "layover": null,
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 115,
+      "premiumEconomy": 215,
+      "business": 415
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL026",
+    "flightNumber": "LH4567",
+    "airline": "LH",
+    "airlineName": "Lufthansa",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "06:00",
+      "terminal": "2"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "12:30",
+      "terminal": "1"
+    },
+    "duration": "6h 30m",
+    "stops": 1,
+    "layover": {
+      "airport": "FRA",
+      "city": "Frankfurt",
+      "duration": "2h 15m"
+    },
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 120,
+      "premiumEconomy": 220,
+      "business": 420
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL027",
+    "flightNumber": "AF8901",
+    "airline": "AF",
+    "airlineName": "Air France",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "08:00",
+      "terminal": "4"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "16:45",
+      "terminal": "2"
+    },
+    "duration": "8h 45m",
+    "stops": 1,
+    "layover": {
+      "airport": "CDG",
+      "city": "Paris",
+      "duration": "4h 30m"
+    },
+    "aircraft": "A320",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 110,
+      "premiumEconomy": 210,
+      "business": 410
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  },
+  {
+    "id": "FL028",
+    "flightNumber": "KL2345",
+    "airline": "KL",
+    "airlineName": "KLM",
+    "departure": {
+      "airport": "LHR",
+      "city": "London",
+      "time": "10:30",
+      "terminal": "4"
+    },
+    "arrival": {
+      "airport": "MAN",
+      "city": "Manchester",
+      "time": "18:15",
+      "terminal": "1"
+    },
+    "duration": "7h 45m",
+    "stops": 1,
+    "layover": {
+      "airport": "AMS",
+      "city": "Amsterdam",
+      "duration": "3h 20m"
+    },
+    "aircraft": "B737",
+    "cabinClass": "Economy",
+    "price": {
+      "economy": 105,
+      "premiumEconomy": 205,
+      "business": 405
+    },
+    "baggage": {
+      "carryOn": 1,
+      "checked": 1
+    },
+    "amenities": ["WiFi", "Entertainment", "Refreshments"],
+    "operatingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+  }
+] 

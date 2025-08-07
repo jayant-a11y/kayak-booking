@@ -1,0 +1,16 @@
+services:
+  react_app:
+    container_name: kayak-bookings
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    image: kayak-bookings
+    ports:
+      - "3400:3400"
+    environment:
+      - NODE_ENV=development
+      - PORT=3400
+    command: npm start
+    volumes:
+      - ./:/app
+      - /app/node_modules

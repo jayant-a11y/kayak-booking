@@ -1,0 +1,325 @@
+{
+  "stops": [
+    {
+      "value": 0,
+      "label": "Nonstop only",
+      "description": "Direct flights only"
+    },
+    {
+      "value": 1,
+      "label": "1 stop",
+      "description": "Flights with one connection"
+    },
+    {
+      "value": 2,
+      "label": "2+ stops",
+      "description": "Flights with multiple connections"
+    }
+  ],
+  "airlines": [
+    {
+      "code": "BA",
+      "name": "British Airways",
+      "alliance": "Oneworld",
+      "isLowCost": false
+    },
+    {
+      "code": "VS",
+      "name": "Virgin Atlantic",
+      "alliance": "None",
+      "isLowCost": false
+    },
+    {
+      "code": "FR",
+      "name": "Ryanair",
+      "alliance": "None",
+      "isLowCost": true
+    },
+    {
+      "code": "U2",
+      "name": "easyJet",
+      "alliance": "None",
+      "isLowCost": true
+    },
+    {
+      "code": "LH",
+      "name": "Lufthansa",
+      "alliance": "Star Alliance",
+      "isLowCost": false
+    },
+    {
+      "code": "AF",
+      "name": "Air France",
+      "alliance": "SkyTeam",
+      "isLowCost": false
+    },
+    {
+      "code": "KL",
+      "name": "KLM",
+      "alliance": "SkyTeam",
+      "isLowCost": false
+    },
+    {
+      "code": "IB",
+      "name": "Iberia",
+      "alliance": "Oneworld",
+      "isLowCost": false
+    },
+    {
+      "code": "TP",
+      "name": "TAP Air Portugal",
+      "alliance": "Star Alliance",
+      "isLowCost": false
+    },
+    {
+      "code": "W6",
+      "name": "Wizz Air",
+      "alliance": "None",
+      "isLowCost": true
+    },
+    {
+      "code": "DY",
+      "name": "Norwegian Air",
+      "alliance": "None",
+      "isLowCost": true
+    },
+    {
+      "code": "EK",
+      "name": "Emirates",
+      "alliance": "None",
+      "isLowCost": false
+    },
+    {
+      "code": "QR",
+      "name": "Qatar Airways",
+      "alliance": "Oneworld",
+      "isLowCost": false
+    },
+    {
+      "code": "TK",
+      "name": "Turkish Airlines",
+      "alliance": "Star Alliance",
+      "isLowCost": false
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopian Airlines",
+      "alliance": "Star Alliance",
+      "isLowCost": false
+    }
+  ],
+  "alliances": [
+    {
+      "name": "Oneworld",
+      "airlines": ["BA", "IB", "QR"]
+    },
+    {
+      "name": "Star Alliance",
+      "airlines": ["LH", "TP", "TK", "ET"]
+    },
+    {
+      "name": "SkyTeam",
+      "airlines": ["AF", "KL"]
+    },
+    {
+      "name": "None",
+      "airlines": ["VS", "FR", "U2", "W6", "DY", "EK"]
+    }
+  ],
+  "cabinClass": [
+    {
+      "value": "Economy",
+      "label": "Economy",
+      "description": "Standard economy class"
+    },
+    {
+      "value": "PremiumEconomy",
+      "label": "Premium Economy",
+      "description": "Enhanced economy with more legroom"
+    },
+    {
+      "value": "Business",
+      "label": "Business",
+      "description": "Business class with premium amenities"
+    },
+    {
+      "value": "First",
+      "label": "First Class",
+      "description": "Luxury first class experience"
+    }
+  ],
+  "departureTimes": [
+    {
+      "value": "06:00",
+      "label": "Early morning (6:00 AM - 9:00 AM)"
+    },
+    {
+      "value": "09:00",
+      "label": "Morning (9:00 AM - 12:00 PM)"
+    },
+    {
+      "value": "12:00",
+      "label": "Afternoon (12:00 PM - 3:00 PM)"
+    },
+    {
+      "value": "15:00",
+      "label": "Late afternoon (3:00 PM - 6:00 PM)"
+    },
+    {
+      "value": "18:00",
+      "label": "Evening (6:00 PM - 9:00 PM)"
+    },
+    {
+      "value": "21:00",
+      "label": "Night (9:00 PM - 12:00 AM)"
+    }
+  ],
+  "priceRanges": [
+    {
+      "min": 0,
+      "max": 50,
+      "label": "Under £50"
+    },
+    {
+      "min": 50,
+      "max": 100,
+      "label": "£50 - £100"
+    },
+    {
+      "min": 100,
+      "max": 200,
+      "label": "£100 - £200"
+    },
+    {
+      "min": 200,
+      "max": 500,
+      "label": "£200 - £500"
+    },
+    {
+      "min": 500,
+      "max": null,
+      "label": "Over £500"
+    }
+  ],
+  "airports": [
+    {
+      "code": "LHR",
+      "name": "Heathrow",
+      "city": "London",
+      "terminal": "5"
+    },
+    {
+      "code": "LGW",
+      "name": "Gatwick",
+      "city": "London",
+      "terminal": "N"
+    },
+    {
+      "code": "STN",
+      "name": "Stansted",
+      "city": "London",
+      "terminal": "1"
+    },
+    {
+      "code": "LCY",
+      "name": "London City",
+      "city": "London",
+      "terminal": "1"
+    },
+    {
+      "code": "MAN",
+      "name": "Manchester",
+      "city": "Manchester",
+      "terminal": "3"
+    },
+    {
+      "code": "BHX",
+      "name": "Birmingham",
+      "city": "Birmingham",
+      "terminal": "1"
+    },
+    {
+      "code": "EDI",
+      "name": "Edinburgh",
+      "city": "Edinburgh",
+      "terminal": "1"
+    },
+    {
+      "code": "GLA",
+      "name": "Glasgow",
+      "city": "Glasgow",
+      "terminal": "1"
+    }
+  ],
+  "amenities": [
+    {
+      "value": "WiFi",
+      "label": "WiFi",
+      "description": "In-flight WiFi available"
+    },
+    {
+      "value": "Entertainment",
+      "label": "Entertainment",
+      "description": "In-flight entertainment system"
+    },
+    {
+      "value": "Refreshments",
+      "label": "Refreshments",
+      "description": "Complimentary drinks and snacks"
+    },
+    {
+      "value": "Power",
+      "label": "Power Outlets",
+      "description": "Seat power outlets available"
+    },
+    {
+      "value": "USB",
+      "label": "USB Charging",
+      "description": "USB charging ports available"
+    },
+    {
+      "value": "Premium",
+      "label": "Premium Service",
+      "description": "Premium cabin service"
+    }
+  ],
+  "baggage": [
+    {
+      "type": "carryOn",
+      "label": "Carry-on Baggage",
+      "description": "Small bag that fits under seat"
+    },
+    {
+      "type": "checked",
+      "label": "Checked Baggage",
+      "description": "Larger bags checked at counter"
+    }
+  ],
+  "bookingSites": [
+    {
+      "name": "Kayak",
+      "url": "https://www.kayak.com",
+      "logo": "https://www.kayak.com/favicon.ico"
+    },
+    {
+      "name": "British Airways",
+      "url": "https://www.britishairways.com",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/British_Airways_Logo.svg/2560px-British_Airways_Logo.svg.png"
+    },
+    {
+      "name": "easyJet",
+      "url": "https://www.easyjet.com",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/EasyJet_logo.svg/2560px-EasyJet_logo.svg.png"
+    },
+    {
+      "name": "Ryanair",
+      "url": "https://www.ryanair.com",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Ryanair_logo_2013.svg/2560px-Ryanair_logo_2013.svg.png"
+    },
+    {
+      "name": "Virgin Atlantic",
+      "url": "https://www.virginatlantic.com",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Virgin_Atlantic_logo.svg/2560px-Virgin_Atlantic_logo.svg.png"
+    }
+  ]
+} 

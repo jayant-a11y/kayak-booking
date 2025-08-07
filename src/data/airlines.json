@@ -1,0 +1,152 @@
+[
+  {
+    "id": "BA",
+    "name": "British Airways",
+    "code": "BA",
+    "logo": "./airline_logos/BA.png",
+    "alliance": "Oneworld",
+    "country": "United Kingdom",
+    "isLowCost": false,
+    "popularity": 95
+  },
+  {
+    "id": "VS",
+    "name": "Virgin Atlantic",
+    "code": "VS",
+    "logo": "./airline_logos/VS.png",
+    "alliance": "None",
+    "country": "United Kingdom",
+    "isLowCost": false,
+    "popularity": 85
+  },
+  {
+    "id": "FR",
+    "name": "Ryanair",
+    "code": "FR",
+    "logo": "./airline_logos/FR.png",
+    "alliance": "None",
+    "country": "Ireland",
+    "isLowCost": true,
+    "popularity": 90
+  },
+  {
+    "id": "U2",
+    "name": "easyJet",
+    "code": "U2",
+    "logo": "./airline_logos/U2.png",
+    "alliance": "None",
+    "country": "United Kingdom",
+    "isLowCost": true,
+    "popularity": 88
+  },
+  {
+    "id": "LH",
+    "name": "Lufthansa",
+    "code": "LH",
+    "logo": "./airline_logos/LH.png",
+    "alliance": "Star Alliance",
+    "country": "Germany",
+    "isLowCost": false,
+    "popularity": 82
+  },
+  {
+    "id": "AF",
+    "name": "Air France",
+    "code": "AF",
+    "logo": "./airline_logos/AF.png",
+    "alliance": "SkyTeam",
+    "country": "France",
+    "isLowCost": false,
+    "popularity": 80
+  },
+  {
+    "id": "KL",
+    "name": "KLM",
+    "code": "KL",
+    "logo": "./airline_logos/KL.png",
+    "alliance": "SkyTeam",
+    "country": "Netherlands",
+    "isLowCost": false,
+    "popularity": 78
+  },
+  {
+    "id": "IB",
+    "name": "Iberia",
+    "code": "IB",
+    "logo": "./airline_logos/IB.png",
+    "alliance": "Oneworld",
+    "country": "Spain",
+    "isLowCost": false,
+    "popularity": 75
+  },
+  {
+    "id": "TP",
+    "name": "TAP Air Portugal",
+    "code": "TP",
+    "logo": "./airline_logos/TP.png",
+    "alliance": "Star Alliance",
+    "country": "Portugal",
+    "isLowCost": false,
+    "popularity": 72
+  },
+  {
+    "id": "W6",
+    "name": "Wizz Air",
+    "code": "W6",
+    "logo": "./airline_logos/W6.png",
+    "alliance": "None",
+    "country": "Hungary",
+    "isLowCost": true,
+    "popularity": 70
+  },
+  {
+    "id": "DY",
+    "name": "Norwegian Air",
+    "code": "DY",
+    "logo": "./airline_logos/DY.png",
+    "alliance": "None",
+    "country": "Norway",
+    "isLowCost": true,
+    "popularity": 65
+  },
+  {
+    "id": "EK",
+    "name": "Emirates",
+    "code": "EK",
+    "logo": "./airline_logos/EK.png",
+    "alliance": "None",
+    "country": "United Arab Emirates",
+    "isLowCost": false,
+    "popularity": 85
+  },
+  {
+    "id": "QR",
+    "name": "Qatar Airways",
+    "code": "QR",
+    "logo": "./airline_logos/QR.png",
+    "alliance": "Oneworld",
+    "country": "Qatar",
+    "isLowCost": false,
+    "popularity": 88
+  },
+  {
+    "id": "TK",
+    "name": "Turkish Airlines",
+    "code": "TK",
+    "logo": "./airline_logos/TK.png",
+    "alliance": "Star Alliance",
+    "country": "Turkey",
+    "isLowCost": false,
+    "popularity": 78
+  },
+  {
+    "id": "ET",
+    "name": "Ethiopian Airlines",
+    "code": "ET",
+    "logo": "./airline_logos/ET.png",
+    "alliance": "Star Alliance",
+    "country": "Ethiopia",
+    "isLowCost": false,
+    "popularity": 68
+  }
+] 

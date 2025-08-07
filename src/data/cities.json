@@ -1,0 +1,127 @@
+[
+  {
+    "id": "LAX",
+    "displayname": "Los Angeles (LAX), California, United States",
+    "name": "Los Angeles International",
+    "city": "Los Angeles",
+    "region": "California",
+    "country": "United States",
+    "code": "LAX",
+    "isMetroOnly": false,
+    "airports": ["LAX"]
+  },
+  {
+    "id": "SFO",
+    "displayname": "San Francisco (SFO), California, United States",
+    "name": "San Francisco International",
+    "city": "San Francisco",
+    "region": "California",
+    "country": "United States",
+    "code": "SFO",
+    "isMetroOnly": false,
+    "airports": ["SFO"]
+  },
+  {
+    "id": "LON",
+    "displayname": "All airports, London, England, United Kingdom, (LON)",
+    "name": "All airports",
+    "city": "London",
+    "region": "England",
+    "country": "United Kingdom",
+    "code": "LON",
+    "isMetroOnly": true,
+    "airports": ["LHR", "LGW", "STN", "LCY"]
+  },
+  {
+    "id": "LHR",
+    "displayname": "Heathrow, London, England, United Kingdom, (LHR)",
+    "name": "Heathrow",
+    "city": "London",
+    "region": "England",
+    "country": "United Kingdom",
+    "code": "LHR",
+    "isMetroOnly": false,
+    "sub": true,
+    "parentMetro": "LON"
+  },
+  {
+    "id": "LGW",
+    "displayname": "Gatwick, London, England, United Kingdom, (LGW)",
+    "name": "Gatwick",
+    "city": "London",
+    "region": "England",
+    "country": "United Kingdom",
+    "code": "LGW",
+    "isMetroOnly": false,
+    "sub": true,
+    "parentMetro": "LON"
+  },
+  {
+    "id": "STN",
+    "displayname": "Stansted, London, England, United Kingdom, (STN)",
+    "name": "Stansted",
+    "city": "London",
+    "region": "England",
+    "country": "United Kingdom",
+    "code": "STN",
+    "isMetroOnly": false,
+    "sub": true,
+    "parentMetro": "LON"
+  },
+  {
+    "id": "LCY",
+    "displayname": "London City, London, England, United Kingdom, (LCY)",
+    "name": "London City",
+    "city": "London",
+    "region": "England",
+    "country": "United Kingdom",
+    "code": "LCY",
+    "isMetroOnly": false,
+    "sub": true,
+    "parentMetro": "LON"
+  },
+  {
+    "id": "MAN",
+    "displayname": "Manchester, Manchester, England, United Kingdom, (MAN)",
+    "name": "Manchester",
+    "city": "Manchester",
+    "region": "England",
+    "country": "United Kingdom",
+    "code": "MAN",
+    "isMetroOnly": false,
+    "airports": ["MAN"]
+  },
+  {
+    "id": "BHX",
+    "displayname": "Birmingham, Birmingham, England, United Kingdom, (BHX)",
+    "name": "Birmingham",
+    "city": "Birmingham",
+    "region": "England",
+    "country": "United Kingdom",
+    "code": "BHX",
+    "isMetroOnly": false,
+    "airports": ["BHX"]
+  },
+  {
+    "id": "EDI",
+    "displayname": "Edinburgh, Edinburgh, Scotland, United Kingdom, (EDI)",
+    "name": "Edinburgh",
+    "city": "Edinburgh",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "code": "EDI",
+    "isMetroOnly": false,
+    "airports": ["EDI"]
+  },
+  {
+    "id": "GLA",
+    "displayname": "Glasgow, Glasgow, Scotland, United Kingdom, (GLA)",
+    "name": "Glasgow",
+    "city": "Glasgow",
+    "region": "Scotland",
+    "country": "United Kingdom",
+    "code": "GLA",
+    "isMetroOnly": false,
+    "airports": ["GLA"]
+  }
+] 
